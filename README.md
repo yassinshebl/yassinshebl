@@ -50,8 +50,8 @@ I am an **AI & Machine Learning Engineer** (B.Sc. Galala University '26) current
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=yassinshebl&bg_color=00000000&color=e6edf3&line=adbac7&point=e6edf3&area_color=444c56&area=true&hide_border=true&radius=0&custom_title=CONTRIBUTION%20ACTIVITY" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yassinshebl&bg_color=00000000&color=1f2328&line=57606a&point=1f2328&area_color=d0d7de&area=true&hide_border=true&radius=0&custom_title=CONTRIBUTION%20ACTIVITY" width="97%" alt="Yassin Shebl GitHub contribution activity" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/telemetry.svg" />
+  <img src="assets/light/telemetry.svg" alt="Yassin Shebl engineering telemetry" />
 </picture>
 </div>
 
