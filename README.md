@@ -7,7 +7,6 @@
 
 <a href="https://www.linkedin.com/in/yassin-shebl"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LINKEDIN-22272e?style=flat-square&logo=linkedin&logoColor=e6edf3" /><img src="https://img.shields.io/badge/LINKEDIN-f6f8fa?style=flat-square&logo=linkedin&logoColor=1f2328" alt="LinkedIn" /></picture></a>
 <a href="mailto:yassinshebl2@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/EMAIL-22272e?style=flat-square&logo=gmail&logoColor=e6edf3" /><img src="https://img.shields.io/badge/EMAIL-f6f8fa?style=flat-square&logo=gmail&logoColor=1f2328" alt="Email" /></picture></a>
-<a href="https://savvysave-4f9cc.web.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LIVE_DEMO:_SAVVYSAVE-22272e?style=flat-square&logo=firebase&logoColor=e6edf3" /><img src="https://img.shields.io/badge/LIVE_DEMO:_SAVVYSAVE-f6f8fa?style=flat-square&logo=firebase&logoColor=1f2328" alt="SavvySave Live Demo" /></picture></a>
 
 </div>
 
@@ -41,7 +40,7 @@ I am an **AI & Machine Learning Engineer** (B.Sc. Galala University '26) current
 | [**qamh-service-desk**](https://github.com/yassinshebl/qamh-service-desk) | Procurement service desk built twice: n8n HITL vs. Python LangChain agent | **39/40 (97.5%)** category & action accuracy, **10/10** PO accuracy · EN/AR/Franco-AR, Gemini API |
 | [**qamh-vendor-validation**](https://github.com/yassinshebl/qamh-vendor-validation) | Supplier registration checker with structured output & tool calling | Deterministic **R1-R11** rules in Python, caching, retries, JSONL cost logging · Gemini API, Pydantic |
 | [**neoguard-nicu-monitor**](https://github.com/yassinshebl/neoguard-nicu-monitor) | Real-time IoT neonatal apnea & sepsis monitoring system (Graduation Project) | **Excellent (A, 4.0/4.0)**, **165+ pytest tests** · FastAPI, React, Random Forest, Ridge, InfluxDB, Pi 5 |
-| [**SavvySave**](https://github.com/yassinshebl/SavvySave) | Full-stack financial planner with AI goal estimator & advisor ([Live App](https://savvysave-4f9cc.web.app)) | React 19, TypeScript 5.8, Firebase Auth & Firestore, Gemini 2.0 Flash |
+| [**SavvySave**](https://github.com/yassinshebl/SavvySave) | Full-stack financial planner with AI goal estimator & advisor | React 19, TypeScript 5.8, Firebase Auth & Firestore, Gemini 2.0 Flash |
 | [**heart-disease-predictor**](https://github.com/yassinshebl/heart-disease-predictor) | End-to-end clinical ML pipeline & Streamlit web app | SVM reached **90.16% accuracy (0.9513 AUC-ROC)** across 4 tested models · Scikit-learn, PCA |
 
 <picture>
