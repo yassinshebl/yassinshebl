@@ -1,0 +1,60 @@
+<svg viewBox="0 0 1000 250" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Applied AI Engineering System Map">
+  <style>
+    .mono { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .draw { stroke-dasharray: 1000; stroke-dashoffset: 1000; animation: draw 1.3s cubic-bezier(.6,0,.2,1) forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    .rise { opacity: 0; animation: rise .85s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    .fade { opacity: 0; animation: fade .7s ease forwards; }
+    @keyframes fade { to { opacity: 1; } }
+    .flow { stroke-dasharray: 5 5; animation: flow 1.8s linear infinite; }
+    @keyframes flow { from { stroke-dashoffset: 20; } to { stroke-dashoffset: 0; } }
+    .pulse { animation: pulse 2.8s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    .a1 { animation-delay: .15s; }
+    .a2 { animation-delay: .40s; }
+    .a3 { animation-delay: .70s; }
+    .a4 { animation-delay: 1.00s; }
+    .a5 { animation-delay: 1.25s; }
+    .a6 { animation-delay: 1.50s; }
+    @media (prefers-reduced-motion: reduce) {
+      .draw, .rise, .fade, .flow, .pulse { animation: none; }
+      .draw { stroke-dashoffset: 0; }
+      .rise, .fade { opacity: 1; transform: none; }
+    }
+</style>
+
+  <g class="fade a1">
+    <rect x="330" y="16" width="340" height="44" rx="6" fill="#22272E" stroke="#444C56" stroke-width="1"/>
+    <text class="mono" fill="#E6EDF3" x="500" y="43" font-size="12.5" font-weight="700" letter-spacing="2" text-anchor="middle">PYTHON · APPLIED AI SYSTEMS</text>
+  </g>
+
+  <path class="flow" d="M 500 60 L 500 84 L 185 84 L 185 108" stroke="#768390" stroke-width="1.2"/>
+  <path class="flow" d="M 500 60 L 500 108" stroke="#768390" stroke-width="1.2"/>
+  <path class="flow" d="M 500 60 L 500 84 L 815 84 L 815 108" stroke="#768390" stroke-width="1.2"/>
+
+  <g class="rise a2">
+    <rect x="40" y="108" width="290" height="122" rx="8" fill="#22272E" stroke="#444C56" stroke-width="1"/>
+    <text class="mono" fill="#768390" x="60" y="132" font-size="10.5" letter-spacing="2">01 · LOCAL RAG &amp; LLMS</text>
+    <text class="mono" fill="#E6EDF3" x="60" y="158" font-size="14" font-weight="700">local-rag-pdf-assistant</text>
+    <text class="sans" fill="#ADBAC7" x="60" y="182" font-size="12.5">Ollama (Llama 3.2) · ChromaDB · Chainlit</text>
+    <text class="mono" fill="#768390" x="60" y="210" font-size="11.5">35+ tok/s · 4 GB VRAM · page citations</text>
+  </g>
+
+  <g class="rise a3">
+    <rect x="355" y="108" width="290" height="122" rx="8" fill="#22272E" stroke="#444C56" stroke-width="1"/>
+    <text class="mono" fill="#768390" x="375" y="132" font-size="10.5" letter-spacing="2">02 · AI AGENTS &amp; WORKFLOWS</text>
+    <text class="mono" fill="#E6EDF3" x="375" y="158" font-size="14" font-weight="700">qamh-service-desk / vendor</text>
+    <text class="sans" fill="#ADBAC7" x="375" y="182" font-size="12.5">LangChain · LangGraph · Gemini API · n8n</text>
+    <text class="mono" fill="#768390" x="375" y="210" font-size="11.5">97.5% eval · 100% PO · R1-R11 rules</text>
+  </g>
+
+  <g class="rise a4">
+    <rect x="670" y="108" width="290" height="122" rx="8" fill="#22272E" stroke="#444C56" stroke-width="1"/>
+    <text class="mono" fill="#768390" x="690" y="132" font-size="10.5" letter-spacing="2">03 · FULL-STACK ML &amp; IOT</text>
+    <text class="mono" fill="#E6EDF3" x="690" y="158" font-size="14" font-weight="700">neoguard · SavvySave · ML</text>
+    <text class="sans" fill="#ADBAC7" x="690" y="182" font-size="12.5">FastAPI · Scikit-learn · React · Pi 5</text>
+    <text class="mono" fill="#768390" x="690" y="210" font-size="11.5">4.0/4.0 grad · 165+ tests · 90.16% SVM</text>
+  </g>
+</svg>

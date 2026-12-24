@@ -1,0 +1,59 @@
+<svg viewBox="0 0 1000 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Yassin Shebl - AI and Machine Learning Engineer">
+  <style>
+    .mono { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .draw { stroke-dasharray: 1000; stroke-dashoffset: 1000; animation: draw 1.3s cubic-bezier(.6,0,.2,1) forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    .rise { opacity: 0; animation: rise .85s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    .fade { opacity: 0; animation: fade .7s ease forwards; }
+    @keyframes fade { to { opacity: 1; } }
+    .flow { stroke-dasharray: 5 5; animation: flow 1.8s linear infinite; }
+    @keyframes flow { from { stroke-dashoffset: 20; } to { stroke-dashoffset: 0; } }
+    .pulse { animation: pulse 2.8s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    .a1 { animation-delay: .15s; }
+    .a2 { animation-delay: .40s; }
+    .a3 { animation-delay: .70s; }
+    .a4 { animation-delay: 1.00s; }
+    .a5 { animation-delay: 1.25s; }
+    .a6 { animation-delay: 1.50s; }
+    @media (prefers-reduced-motion: reduce) {
+      .draw, .rise, .fade, .flow, .pulse { animation: none; }
+      .draw { stroke-dashoffset: 0; }
+      .rise, .fade { opacity: 1; transform: none; }
+    }
+</style>
+
+  <g class="fade a1">
+    <text class="mono" fill="#768390" x="40" y="40" font-size="11" letter-spacing="3">PORTFOLIO / INDEX 001</text>
+    <text class="mono" fill="#768390" x="960" y="40" font-size="11" letter-spacing="3" text-anchor="end">CAIRO, EG · 30.04° N</text>
+  </g>
+  <line class="draw a1" x1="40" y1="54" x2="960" y2="54" stroke="#444C56" stroke-width="1"/>
+
+  <g class="rise a2">
+    <text class="mono" fill="#E6EDF3" x="38" y="148" font-size="68" font-weight="700" letter-spacing="-2">Yassin Shebl</text>
+  </g>
+  <g class="fade a3">
+    <text class="mono" fill="#ADBAC7" x="40" y="186" font-size="18">AI &amp; Machine Learning Engineer · Galala University '26</text>
+  </g>
+
+  <g class="fade a4">
+    <text class="mono" fill="#768390" x="40" y="236" font-size="13" letter-spacing="0.8">focus  &#9656;</text>
+    <text class="mono" fill="#E6EDF3" x="128" y="236" font-size="13" letter-spacing="0.5">local RAG · AI agents · LangChain &amp; LangGraph · FastAPI · full-stack ML</text>
+  </g>
+  <g class="fade a5">
+    <text class="mono" fill="#768390" x="40" y="262" font-size="13" letter-spacing="0.8">track  &#9656;</text>
+    <text class="mono" fill="#ADBAC7" x="128" y="262" font-size="13" letter-spacing="0.5">ITIDA x Sprints Train-to-Hire (Applied AI &amp; GenAI) · AWS AI Practitioner</text>
+  </g>
+
+  <line class="draw a5" x1="40" y1="296" x2="960" y2="296" stroke="#444C56" stroke-width="1"/>
+  <g class="fade a6">
+    <text class="mono" fill="#768390" x="40" y="324" font-size="11" letter-spacing="2.5">LOCAL RAG</text>
+    <text class="mono" fill="#444C56" x="164" y="324" font-size="11">·</text>
+    <text class="mono" fill="#768390" x="190" y="324" font-size="11" letter-spacing="2.5">AI AGENTS</text>
+    <text class="mono" fill="#444C56" x="314" y="324" font-size="11">·</text>
+    <text class="mono" fill="#768390" x="340" y="324" font-size="11" letter-spacing="2.5">FULL-STACK ML &amp; IOT</text>
+    <text class="mono" fill="#ADBAC7" x="960" y="324" font-size="11" letter-spacing="2.5" text-anchor="end">OPEN TO AI / ML ROLES</text>
+  </g>
+</svg>
