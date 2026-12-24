@@ -14,57 +14,57 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/s01.svg" />
   <img src="assets/light/s01.svg" alt="01 / About" />
 </picture>
-
-I am an **AI & Machine Learning Engineer** (B.Sc. Galala University '26) currently in the **ITIDA x Sprints Train-to-Hire** track (Applied AI & GenAI Development). I focus on turning AI ideas into working, tested software, from local RAG pipelines and tool-calling agents to ML models and FastAPI backends.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/about.svg" />
+  <img src="assets/light/about.svg" alt="About Yassin Shebl" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/s02.svg" />
   <img src="assets/light/s02.svg" alt="02 / System Map" />
 </picture>
-
-<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/system-map.svg" />
   <img src="assets/light/system-map.svg" alt="Applied AI System Map" />
 </picture>
-</div>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/s03.svg" />
   <img src="assets/light/s03.svg" alt="03 / Featured Projects" />
 </picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects.svg" />
+  <img src="assets/light/projects.svg" alt="Featured Projects" />
+</picture>
 
-| Project | Summary | Verified Metrics & Stack |
-|---|---|---|
-| [**local-rag-pdf-assistant**](https://github.com/yassinshebl/local-rag-pdf-assistant) | 100% private local PDF Q&A web app with page citations | **35+ tok/s** on 4 GB VRAM · Python, LangChain, ChromaDB, Ollama (`llama3.2`), Chainlit, pytest |
-| [**qamh-service-desk**](https://github.com/yassinshebl/qamh-service-desk) | Procurement service desk built twice: n8n HITL vs. Python LangChain agent | **39/40 (97.5%)** category & action accuracy, **10/10** PO accuracy · EN/AR/Franco-AR, Gemini API |
-| [**qamh-vendor-validation**](https://github.com/yassinshebl/qamh-vendor-validation) | Supplier registration checker with structured output & tool calling | Deterministic **R1-R11** rules in Python, caching, retries, JSONL cost logging · Gemini API, Pydantic |
-| [**neoguard-nicu-monitor**](https://github.com/yassinshebl/neoguard-nicu-monitor) | Real-time IoT neonatal apnea & sepsis monitoring system (Graduation Project) | **Excellent (A, 4.0/4.0)**, **165+ pytest tests** · FastAPI, React, Random Forest, Ridge, InfluxDB, Pi 5 |
-| [**SavvySave**](https://github.com/yassinshebl/SavvySave) | Full-stack financial planner with AI goal estimator & advisor | React 19, TypeScript 5.8, Firebase Auth & Firestore, Gemini 2.0 Flash |
-| [**heart-disease-predictor**](https://github.com/yassinshebl/heart-disease-predictor) | End-to-end clinical ML pipeline & Streamlit web app | SVM reached **90.16% accuracy (0.9513 AUC-ROC)** across 4 tested models · Scikit-learn, PCA |
+<div align="center">
+
+<a href="https://github.com/yassinshebl/local-rag-pdf-assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/01_LOCAL--RAG-22272e?style=flat-square" /><img src="https://img.shields.io/badge/01_LOCAL--RAG-f6f8fa?style=flat-square" alt="local-rag-pdf-assistant" /></picture></a>
+<a href="https://github.com/yassinshebl/qamh-service-desk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/02_QAMH--DESK-22272e?style=flat-square" /><img src="https://img.shields.io/badge/02_QAMH--DESK-f6f8fa?style=flat-square" alt="qamh-service-desk" /></picture></a>
+<a href="https://github.com/yassinshebl/qamh-vendor-validation"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/03_QAMH--VENDOR-22272e?style=flat-square" /><img src="https://img.shields.io/badge/03_QAMH--VENDOR-f6f8fa?style=flat-square" alt="qamh-vendor-validation" /></picture></a>
+<a href="https://github.com/yassinshebl/neoguard-nicu-monitor"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/04_NEOGUARD-22272e?style=flat-square" /><img src="https://img.shields.io/badge/04_NEOGUARD-f6f8fa?style=flat-square" alt="neoguard-nicu-monitor" /></picture></a>
+<a href="https://github.com/yassinshebl/SavvySave"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/05_SAVVYSAVE-22272e?style=flat-square" /><img src="https://img.shields.io/badge/05_SAVVYSAVE-f6f8fa?style=flat-square" alt="SavvySave" /></picture></a>
+<a href="https://github.com/yassinshebl/heart-disease-predictor"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/06_HEART--ML-22272e?style=flat-square" /><img src="https://img.shields.io/badge/06_HEART--ML-f6f8fa?style=flat-square" alt="heart-disease-predictor" /></picture></a>
+
+</div>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/s04.svg" />
   <img src="assets/light/s04.svg" alt="04 / Telemetry" />
 </picture>
-
-<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/telemetry.svg" />
   <img src="assets/light/telemetry.svg" alt="Yassin Shebl engineering telemetry" />
 </picture>
-</div>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/s05.svg" />
-  <img src="assets/light/s05.svg" alt="05 / Stack & Credentials" />
+  <img src="assets/light/s05.svg" alt="05 / Stack and Credentials" />
 </picture>
-
-- **AI & GenAI:** RAG, LangChain, LangGraph, AI Agents, ChromaDB, Ollama, Gemini API, Anthropic Agent SDK, Prompt Engineering, n8n
-- **Machine Learning:** Python, Scikit-learn, XGBoost, TensorFlow, Keras, Pandas, NumPy, OpenCV
-- **Backend, Cloud & Testing:** FastAPI, Docker, SQL, InfluxDB, Firebase, AWS (SageMaker, S3, EC2), pytest, Git
-- **Frontend:** React, TypeScript, Streamlit
-- **Certifications & Training:** ITIDA x Sprints Train-to-Hire (Applied AI & GenAI, *In Progress*) · AWS AI Practitioner (Manara, *Jul 2026*) · Anthropic AI Fluency & Introduction to Agent Skills (*2026*)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg" />
+  <img src="assets/light/stack.svg" alt="Technical Stack and Credentials" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg" />

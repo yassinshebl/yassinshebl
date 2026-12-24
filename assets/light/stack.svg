@@ -1,0 +1,24 @@
+<svg viewBox="0 0 1000 290" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Technical stack and credentials">
+  <style>
+    .mono { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .rise { opacity: 0; animation: rise .6s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) { .rise { animation: none; opacity: 1; transform: none; } }
+  </style>
+  <line x1="158" y1="10" x2="158" y2="280" stroke="#D0D7DE" stroke-width="1" opacity="0.5"/>
+  <text class="mono rise" style="animation-delay:0.10s" x="40" y="32" font-size="11.5" fill="#6E7781" letter-spacing="2">LANGUAGES</text>
+  <text class="mono rise" style="animation-delay:0.10s" x="176" y="32" font-size="14" fill="#1F2328">Python · C++ · SQL · TypeScript · JavaScript · Dart</text>
+  <text class="mono rise" style="animation-delay:0.19s" x="40" y="66" font-size="11.5" fill="#6E7781" letter-spacing="2">AI &amp; GENAI</text>
+  <text class="mono rise" style="animation-delay:0.19s" x="176" y="66" font-size="14" fill="#1F2328">RAG · LangChain · LangGraph · AI Agents · ChromaDB · Ollama · Gemini API · n8n</text>
+  <text class="mono rise" style="animation-delay:0.28s" x="40" y="100" font-size="11.5" fill="#6E7781" letter-spacing="2">ML &amp; DATA</text>
+  <text class="mono rise" style="animation-delay:0.28s" x="176" y="100" font-size="14" fill="#1F2328">Scikit-learn · XGBoost · TensorFlow · Keras · Pandas · NumPy · OpenCV</text>
+  <text class="mono rise" style="animation-delay:0.37s" x="40" y="134" font-size="11.5" fill="#6E7781" letter-spacing="2">BACKEND</text>
+  <text class="mono rise" style="animation-delay:0.37s" x="176" y="134" font-size="14" fill="#1F2328">FastAPI · Docker · InfluxDB · Firebase · AWS (SageMaker, S3, EC2) · pytest · Git</text>
+  <text class="mono rise" style="animation-delay:0.46s" x="40" y="168" font-size="11.5" fill="#6E7781" letter-spacing="2">FRONTEND</text>
+  <text class="mono rise" style="animation-delay:0.46s" x="176" y="168" font-size="14" fill="#1F2328">React · TypeScript · Streamlit · Chainlit</text>
+  <line x1="40" y1="196" x2="960" y2="196" stroke="#D0D7DE" stroke-width="1" opacity="0.6"/>
+  <text class="mono rise" style="animation-delay:0.60s" x="40" y="228" font-size="11.5" fill="#6E7781" letter-spacing="2">TRACK</text>
+  <text class="mono rise" style="animation-delay:0.60s" x="176" y="228" font-size="14" fill="#57606A">ITIDA x Sprints Train-to-Hire · Applied AI &amp; GenAI Development (In Progress)</text>
+  <text class="mono rise" style="animation-delay:0.70s" x="40" y="262" font-size="11.5" fill="#6E7781" letter-spacing="2">CERTS</text>
+  <text class="mono rise" style="animation-delay:0.70s" x="176" y="262" font-size="14" fill="#57606A">AWS AI Practitioner (Jul 2026) · Anthropic AI Fluency &amp; Agent Skills (2026)</text>
+</svg>
