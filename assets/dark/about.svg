@@ -8,7 +8,7 @@
     @media (prefers-reduced-motion: reduce) { .rise { animation: none; opacity: 1; transform: none; } }
   </style>
 
-  <text class="mono rise a1" x="40" y="32" font-size="15.5" fill="#E6EDF3">AI &amp; Machine Learning Engineer (B.Sc. Galala University '26), based in Cairo.</text>
+  <text class="mono rise a1" x="40" y="32" font-size="15.5" fill="#E6EDF3">AI &amp; Machine Learning Engineer (B.Eng. Galala University '26), based in Cairo.</text>
   <text class="mono rise a2" x="40" y="60" font-size="15.5" fill="#E6EDF3">Building practical local RAG systems, AI agents, and full-stack ML apps in Python.</text>
   <text class="mono rise a3" x="40" y="88" font-size="14.5" fill="#768390">Focused on turning AI ideas into tested, working software from ML pipeline to backend API.</text>
 
