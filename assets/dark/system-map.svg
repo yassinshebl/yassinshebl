@@ -45,9 +45,9 @@
   <g class="rise a3">
     <rect x="355" y="108" width="290" height="122" rx="8" fill="#22272E" stroke="#444C56" stroke-width="1"/>
     <text class="mono" fill="#768390" x="375" y="132" font-size="10.5" letter-spacing="2">02 · AI AGENTS &amp; WORKFLOWS</text>
-    <text class="mono" fill="#E6EDF3" x="375" y="158" font-size="14" font-weight="700">qamh-service-desk / vendor</text>
-    <text class="sans" fill="#ADBAC7" x="375" y="182" font-size="12.5">LangChain · LangGraph · Gemini API · n8n</text>
-    <text class="mono" fill="#768390" x="375" y="210" font-size="11.5">97.5% eval · 100% PO · R1-R11 rules</text>
+    <text class="mono" fill="#E6EDF3" x="375" y="158" font-size="14" font-weight="700">qamh-p2p · desk · research</text>
+    <text class="sans" fill="#ADBAC7" x="375" y="182" font-size="12.5">LangGraph · MCP · LangChain · n8n</text>
+    <text class="mono" fill="#768390" x="375" y="210" font-size="11.5">18/18 P2P · 97.5% desk · 10/10 RAG</text>
   </g>
 
   <g class="rise a4">
