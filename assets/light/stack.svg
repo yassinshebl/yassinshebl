@@ -9,7 +9,7 @@
   <text class="mono rise" style="animation-delay:0.10s" x="40" y="32" font-size="11.5" fill="#6E7781" letter-spacing="2">LANGUAGES</text>
   <text class="mono rise" style="animation-delay:0.10s" x="176" y="32" font-size="14" fill="#1F2328">Python · C++ · SQL · TypeScript · JavaScript · Dart</text>
   <text class="mono rise" style="animation-delay:0.19s" x="40" y="66" font-size="11.5" fill="#6E7781" letter-spacing="2">AI &amp; GENAI</text>
-  <text class="mono rise" style="animation-delay:0.19s" x="176" y="66" font-size="14" fill="#1F2328">RAG · LangChain · LangGraph · AI Agents · ChromaDB · Ollama · Gemini API · n8n</text>
+  <text class="mono rise" style="animation-delay:0.19s" x="176" y="66" font-size="14" fill="#1F2328">RAG · LangGraph · MCP · LangChain · LangSmith · ChromaDB · Ollama · Gemini API · n8n</text>
   <text class="mono rise" style="animation-delay:0.28s" x="40" y="100" font-size="11.5" fill="#6E7781" letter-spacing="2">ML &amp; DATA</text>
   <text class="mono rise" style="animation-delay:0.28s" x="176" y="100" font-size="14" fill="#1F2328">Scikit-learn · XGBoost · TensorFlow · Keras · Pandas · NumPy · OpenCV</text>
   <text class="mono rise" style="animation-delay:0.37s" x="40" y="134" font-size="11.5" fill="#6E7781" letter-spacing="2">BACKEND</text>
