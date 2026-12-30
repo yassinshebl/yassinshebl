@@ -6,51 +6,51 @@
     @media (prefers-reduced-motion: reduce) { .row { animation: none; opacity: 1; } }
   </style>
   <g class="row" style="animation-delay:0.08s" transform="translate(0 14)">
-    <text class="mono" fill="#1F2328" x="40" y="22" font-size="15.5" font-weight="700" letter-spacing="0.6">01 / LOCAL RAG PDF ASSISTANT</text>
-    <text class="mono" fill="#57606A" x="960" y="22" font-size="11" letter-spacing="1.5" text-anchor="end">30-45 TOK/S · 4 GB VRAM</text>
-    <text class="mono" fill="#57606A" x="40" y="46" font-size="12.5">100% private local PDF Q&amp;A web app with exact page citations and side-by-side excerpt inspection.</text>
-    <text class="mono" fill="#57606A" x="40" y="65" font-size="12.5">Optimized Llama 3.2 (3B) inference on 4 GB VRAM with in-memory ChromaDB session isolation and pytest checks.</text>
-    <text class="mono" fill="#6E7781" x="40" y="86" font-size="10.5" letter-spacing="0.8">PYTHON · LANGCHAIN · CHROMADB · OLLAMA · CHAINLIT · PYMUPDF · PYTEST</text>
+    <text class="mono" fill="#1F2328" x="40" y="22" font-size="15.5" font-weight="700" letter-spacing="0.6">01 / QAMH PROCURE-TO-PAY MULTI-AGENT</text>
+    <text class="mono" fill="#57606A" x="960" y="22" font-size="11" letter-spacing="1.5" text-anchor="end">18/18 EVAL · 37 TESTS</text>
+    <text class="mono" fill="#57606A" x="40" y="46" font-size="12.5">Multi-agent P2P system combining LangGraph HITL interrupts, a 14-tool MCP v2 server, and ChromaDB RAG.</text>
+    <text class="mono" fill="#57606A" x="40" y="65" font-size="12.5">Deterministic financial rules in Python behind FastAPI, verified Docker image, and public LangSmith traces.</text>
+    <text class="mono" fill="#6E7781" x="40" y="86" font-size="10.5" letter-spacing="0.8">PYTHON · LANGGRAPH · MCP · FASTAPI · CHROMADB · LANGSMITH · DOCKER · PYTEST</text>
     <line x1="40" y1="100" x2="960" y2="100" stroke="#D0D7DE" stroke-width="1" opacity="0.6"/>
   </g>
   <g class="row" style="animation-delay:0.16s" transform="translate(0 126)">
-    <text class="mono" fill="#1F2328" x="40" y="22" font-size="15.5" font-weight="700" letter-spacing="0.6">02 / QAMH PROCUREMENT SERVICE DESK</text>
+    <text class="mono" fill="#1F2328" x="40" y="22" font-size="15.5" font-weight="700" letter-spacing="0.6">02 / LOCAL RAG PDF ASSISTANT</text>
+    <text class="mono" fill="#57606A" x="960" y="22" font-size="11" letter-spacing="1.5" text-anchor="end">30-45 TOK/S · 4 GB VRAM</text>
+    <text class="mono" fill="#57606A" x="40" y="46" font-size="12.5">100% private local PDF Q&amp;A web app with exact page citations and side-by-side excerpt inspection.</text>
+    <text class="mono" fill="#57606A" x="40" y="65" font-size="12.5">Tuned Llama 3.2 (3B) on 4 GB VRAM with in-memory ChromaDB session isolation and 9 automated pytest tests.</text>
+    <text class="mono" fill="#6E7781" x="40" y="86" font-size="10.5" letter-spacing="0.8">PYTHON · LANGCHAIN · CHROMADB · OLLAMA · CHAINLIT · PYMUPDF · PYTEST</text>
+    <line x1="40" y1="100" x2="960" y2="100" stroke="#D0D7DE" stroke-width="1" opacity="0.6"/>
+  </g>
+  <g class="row" style="animation-delay:0.24s" transform="translate(0 238)">
+    <text class="mono" fill="#1F2328" x="40" y="22" font-size="15.5" font-weight="700" letter-spacing="0.6">03 / QAMH PROCUREMENT SERVICE DESK</text>
     <text class="mono" fill="#57606A" x="960" y="22" font-size="11" letter-spacing="1.5" text-anchor="end">97.5% EVAL · 10/10 PO</text>
     <text class="mono" fill="#57606A" x="40" y="46" font-size="12.5">Internal procurement service desk built twice to compare an n8n HITL workflow against a Python LangChain agent.</text>
     <text class="mono" fill="#57606A" x="40" y="65" font-size="12.5">Supports English, Arabic, and Franco-Arabic with 3 typed tools and a resumable 40-request evaluation suite.</text>
     <text class="mono" fill="#6E7781" x="40" y="86" font-size="10.5" letter-spacing="0.8">PYTHON · LANGCHAIN · N8N · GEMINI API · AI AGENTS · HUMAN-IN-THE-LOOP</text>
     <line x1="40" y1="100" x2="960" y2="100" stroke="#D0D7DE" stroke-width="1" opacity="0.6"/>
   </g>
-  <g class="row" style="animation-delay:0.24s" transform="translate(0 238)">
-    <text class="mono" fill="#1F2328" x="40" y="22" font-size="15.5" font-weight="700" letter-spacing="0.6">03 / QAMH VENDOR VALIDATION SERVICE</text>
-    <text class="mono" fill="#57606A" x="960" y="22" font-size="11" letter-spacing="1.5" text-anchor="end">RULES R1-R11 · COST LOGS</text>
+  <g class="row" style="animation-delay:0.32s" transform="translate(0 350)">
+    <text class="mono" fill="#1F2328" x="40" y="22" font-size="15.5" font-weight="700" letter-spacing="0.6">04 / QAMH VENDOR VALIDATION SERVICE</text>
+    <text class="mono" fill="#57606A" x="960" y="22" font-size="11" letter-spacing="1.5" text-anchor="end">RULES R1-R11 · 20/20</text>
     <text class="mono" fill="#57606A" x="40" y="46" font-size="12.5">Python CLI checking supplier registration emails and JSON exports before onboarding to the vendor master.</text>
     <text class="mono" fill="#57606A" x="40" y="65" font-size="12.5">Uses Gemini structured output and tool calling for extraction, while deterministic rules R1-R11 run in code.</text>
     <text class="mono" fill="#6E7781" x="40" y="86" font-size="10.5" letter-spacing="0.8">PYTHON · GEMINI API · PYDANTIC · TOOL CALLING · CACHING · RETRIES</text>
     <line x1="40" y1="100" x2="960" y2="100" stroke="#D0D7DE" stroke-width="1" opacity="0.6"/>
   </g>
-  <g class="row" style="animation-delay:0.32s" transform="translate(0 350)">
-    <text class="mono" fill="#1F2328" x="40" y="22" font-size="15.5" font-weight="700" letter-spacing="0.6">04 / NEOGUARD NICU MONITOR</text>
+  <g class="row" style="animation-delay:0.40s" transform="translate(0 462)">
+    <text class="mono" fill="#1F2328" x="40" y="22" font-size="15.5" font-weight="700" letter-spacing="0.6">05 / NEOGUARD NICU MONITOR</text>
     <text class="mono" fill="#57606A" x="960" y="22" font-size="11" letter-spacing="1.5" text-anchor="end">4.0/4.0 GRAD · PI 5 &amp; IOT</text>
     <text class="mono" fill="#57606A" x="40" y="46" font-size="12.5">5-member team IoT NICU monitoring system (4.0/4.0) integrating FastAPI, InfluxDB, React, and ML models.</text>
     <text class="mono" fill="#57606A" x="40" y="65" font-size="12.5">Owned Raspberry Pi 5 Linux setup, GPIO/I2S hardware wiring, actuators, and end-to-end system integration.</text>
     <text class="mono" fill="#6E7781" x="40" y="86" font-size="10.5" letter-spacing="0.8">RASPBERRY PI 5 · LINUX · GPIO / I2S · FASTAPI · INFLUXDB · REACT · PYTHON</text>
     <line x1="40" y1="100" x2="960" y2="100" stroke="#D0D7DE" stroke-width="1" opacity="0.6"/>
   </g>
-  <g class="row" style="animation-delay:0.40s" transform="translate(0 462)">
-    <text class="mono" fill="#1F2328" x="40" y="22" font-size="15.5" font-weight="700" letter-spacing="0.6">05 / SAVVYSAVE FINANCIAL PLANNER</text>
-    <text class="mono" fill="#57606A" x="960" y="22" font-size="11" letter-spacing="1.5" text-anchor="end">REACT 19 · GEMINI 2.0 FLASH</text>
+  <g class="row" style="animation-delay:0.48s" transform="translate(0 574)">
+    <text class="mono" fill="#1F2328" x="40" y="22" font-size="15.5" font-weight="700" letter-spacing="0.6">06 / SAVVYSAVE FINANCIAL PLANNER</text>
+    <text class="mono" fill="#57606A" x="960" y="22" font-size="11" letter-spacing="1.5" text-anchor="end">REACT 19 · GEMINI API</text>
     <text class="mono" fill="#57606A" x="40" y="46" font-size="12.5">Full-stack financial planner built for Egyptian users with Firebase Auth and real-time Firestore sync.</text>
     <text class="mono" fill="#57606A" x="40" y="65" font-size="12.5">Includes an AI Plan Generator for EGP goal estimates and an AI Advisor analyzing income, expenses, and progress.</text>
     <text class="mono" fill="#6E7781" x="40" y="86" font-size="10.5" letter-spacing="0.8">REACT 19 · TYPESCRIPT · FIREBASE · FIRESTORE · GEMINI API · RECHARTS</text>
-    <line x1="40" y1="100" x2="960" y2="100" stroke="#D0D7DE" stroke-width="1" opacity="0.6"/>
-  </g>
-  <g class="row" style="animation-delay:0.48s" transform="translate(0 574)">
-    <text class="mono" fill="#1F2328" x="40" y="22" font-size="15.5" font-weight="700" letter-spacing="0.6">06 / HEART DISEASE PREDICTOR</text>
-    <text class="mono" fill="#57606A" x="960" y="22" font-size="11" letter-spacing="1.5" text-anchor="end">90.16% SVM · 0.9513 AUC</text>
-    <text class="mono" fill="#57606A" x="40" y="46" font-size="12.5">End-to-end clinical ML pipeline using PCA, ANOVA/Chi-Square feature selection, and GridSearchCV tuning.</text>
-    <text class="mono" fill="#57606A" x="40" y="65" font-size="12.5">Benchmarked 4 classifiers (SVM, Logistic Regression, Random Forest, Decision Tree) with a Streamlit web app.</text>
-    <text class="mono" fill="#6E7781" x="40" y="86" font-size="10.5" letter-spacing="0.8">PYTHON · SCIKIT-LEARN · STREAMLIT · PCA · K-MEANS · MACHINE LEARNING</text>
-    
+
   </g>
 </svg>
